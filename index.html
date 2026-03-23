@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon"
+        href="https://jpassetsid.jobplanet.com/production/uploads/company/logo/91968/thumb_solutech.png"
+        type="image/x-icon">
+    <title>SOLUTECH API</title>
+</head>
+
+<body>
+    <h1>API Solutech</h1>
+
+    <hr> <!--  iserir uma linha para separar -->
+
+    <h1>Buscar Post por ID</h1>
+
+    <br><br> <!--Quebra de linha-->
+
+    <input type="text" id="buscarID" placeholder="Digite o ID">
+    <button id="btn1">Buscar Post</button>
+
+    <br><br>
+
+    <hr>
+    <h1> Buscar Todos os Posts</h1>
+    <br>
+    <button id="btnBuscar">Buscar Posts</button>
+    <br><br>
+
+    <hr>
+    <h1>Criar Novo Post</h1>
+    <input type="text" id="titulo" placeholder="Digite o Título">
+    <br><br>
+    <input type="text" id="conteudo" placeholder="Digite o Conteúdo">
+    <br><br>
+    <button id="criar">Criar Post</button>
+    <hr>
+
+    <h1>Atualizar Post</h1>
+    <input type="number" id="novoID" placeholder="Digite o ID do Post">
+    <br><br>
+    <input type="text" id="novoTitulo" placeholder="Digite um Título">
+    <br><br>
+    <button id="atualizar">Atualizar</button>
+    
+    <hr>
+
+    <h1>Deletar Post</h1>
+    <input type="text" id="deletarPost" placeholder="Digite o ID do post a ser deletado">
+    <br><br>
+    <button id="btnDeletar">Deletar</button>
+
+
+
+
+
+
+
+    <br><br>
+    <hr>
+    <h1 id="respostas">Resultado</h1>
+    <div id="resultado"></div>
+
+<script src="script.js"></script>
+</body>
+
+</html>
